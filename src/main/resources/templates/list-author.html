@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>Author Detail</title>
+
+<link rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+<link rel="stylesheet" th:href="@{/css/app.css}" href="/css/app.css">
+</head>
+<body>
+	<div th:insert="comman/header :: header"></div>
+	<div class="container my-5">
+		<h3>Author Detail</h3>
+		<div class="card">
+			<div class="card-body">
+				<p><strong>Name:</strong> <span th:text="${author.name}"></span></p>
+				<p><strong>Description:</strong> <span th:text="${author.description}"></span></p>
+				<a href="/authors" class="btn btn-secondary">Back</a>
+			</div>
+		</div>
+	</div>
+	<div th:insert="comman/footer :: footer"></div>
+</body>
+</html>
+
+

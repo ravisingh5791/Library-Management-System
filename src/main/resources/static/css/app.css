@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  --bg-page: linear-gradient(135deg, #f3f8ff 0%, #f8f5ff 48%, #eefaf4 100%);
+  --bg-surface: rgba(255, 255, 255, 0.92);
+  --text-main: #1d2b45;
+  --text-muted: #5f6f8f;
+  --brand: #0f9fb7;
+  --brand-dark: #0b7285;
+  --accent: #2ea66f;
+  --border-soft: #d9e6f2;
+  --shadow-soft: 0 16px 40px rgba(26, 51, 90, 0.11);
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  color: var(--text-main);
+  background: var(--bg-page);
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.app-navbar {
+  background: linear-gradient(115deg, #0ba7c6 0%, #1b76b8 52%, #1b556d 100%);
+  box-shadow: 0 8px 22px rgba(9, 45, 79, 0.25);
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+}
+
+.app-navbar .navbar-brand,
+.app-navbar .nav-link {
+  color: #f8fbff !important;
+}
+
+.app-navbar .navbar-brand {
+  font-weight: 700;
+}
+
+.app-navbar .nav-link {
+  font-weight: 500;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem !important;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.app-navbar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.container {
+  animation: fade-up 0.45s ease;
+}
+
+.container.my-2,
+.container.my-5 {
+  margin-top: 2.2rem !important;
+}
+
+.card,
+.card-body {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+}
+
+.card-body {
+  padding: 1.4rem 1.5rem;
+}
+
+.table {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.table thead th {
+  background: #ecf5ff;
+  color: #32557d;
+  border-bottom: 0;
+}
+
+.table td,
+.table th {
+  border-color: #e5eef6;
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 1px solid #c9dceb;
+  min-height: 44px;
+}
+
+.form-control:focus {
+  border-color: #6ab5ff;
+  box-shadow: 0 0 0 0.2rem rgba(40, 145, 255, 0.2);
+}
+
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary,
+.btn-info {
+  background: linear-gradient(120deg, #1598cc 0%, #256ec7 100%);
+  border-color: transparent;
+  box-shadow: 0 8px 18px rgba(34, 114, 187, 0.28);
+}
+
+.btn-success {
+  background: linear-gradient(120deg, #2da869 0%, #1d8d7d 100%);
+  border-color: transparent;
+  box-shadow: 0 8px 18px rgba(36, 134, 88, 0.26);
+}
+
+.btn-warning {
+  color: #fff;
+  background: linear-gradient(120deg, #f09a2f 0%, #e06f38 100%);
+  border-color: transparent;
+}
+
+.btn-danger {
+  background: linear-gradient(120deg, #d44857 0%, #b93f70 100%);
+  border-color: transparent;
+}
+
+.pagination a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-right: 8px;
+  border-radius: 50%;
+  border: 1px solid #d3e3f5;
+  color: #2d5f99;
+  text-decoration: none;
+  background: #fff;
+}
+
+.pagination a.active {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(120deg, #139fcc 0%, #266ec7 100%);
+}
+
+.site-footer {
+  margin-top: 2rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.login-shell {
+  max-width: 680px;
+  margin-top: 3.5rem;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .app-navbar .navbar-brand {
+    font-size: 1.03rem;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  .container.my-2,
+  .container.my-5 {
+    margin-top: 1.4rem !important;
+  }
+
+  .login-shell {
+    margin-top: 1.8rem;
+  }
+}
